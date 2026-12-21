@@ -1,0 +1,37 @@
+.topic-reading {
+  margin-top: 22px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 16px;
+}
+.topic-reading-head h2 { display: flex; align-items: center; gap: 8px; margin: 0 0 4px; font-size: 17px; }
+.topic-reading-head p { margin: 0 0 12px; color: var(--muted); font-size: 13px; line-height: 1.5; }
+.topic-reading-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.topic-reading-tabs button {
+  border: 1px solid var(--line);
+  background: var(--soft);
+  color: var(--text);
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 12px;
+  font-weight: 650;
+}
+.topic-reading-tabs button.active { background: #efedff; border-color: #8d80dd; color: #4c3fb8; }
+.dark .topic-reading-tabs button.active { background: #2e2a52; color: #d6cfff; }
+.topic-reading-meta { display: grid; gap: 4px; margin-bottom: 12px; }
+.topic-reading-meta span { font-size: 12px; color: var(--muted); }
+.topic-reading-meta p { margin: 2px 0 0; font-size: 13px; line-height: 1.5; }
+.topic-reading-frame {
+  display: block;
+  width: 100%;
+  height: min(78vh, 900px);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--soft);
+}
+.topic-reading-fallback { margin: 8px 0 12px; font-size: 12px; color: var(--muted); }
+.topic-reading a.secondary-button { text-decoration: none; }
+/* Navegadores de celular não exibem PDF dentro da página: ali fica só o link. */
+@media (pointer: coarse) and (max-width: 900px) {
+  .topic-reading-frame { display: none; }
+}
