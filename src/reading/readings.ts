@@ -21,12 +21,24 @@ const sourceUfes ="eduCAPES · Mestrado em Ensino de Física (UFES)";
 const sourceUfu = "eduCAPES · PROFMAT (UFU)";
 const sourceCaderno = "Caderno do Aluno SEE-SP · acervo do IF-USP";
 
-const sourceObmep = "Portal da Matemática · IMPA e OBMEP";
-
-// Material teórico do Portal da Matemática. Cada PDF é curto e trata só do assunto, por isso abre na primeira página.
-const obmep = (title: string, file: string, pages: number, note: string): Reading => ({
-  title, source: sourceObmep, note, pages: pages + " páginas",
-  url: "https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/" + file + "#page=1"
+// Matemática: cadernos e apostilas de universidades públicas.
+const matematica = {
+  ufsmFuncoes: ["UFSM · Caderno didático, Conjuntos e funções", "https://educapes.capes.gov.br/bitstream/capes/705089/2/1%20SI%20Funcoes.pdf"],
+  ufsmProgressoes: ["UFSM · Caderno didático, Progressões", "https://educapes.capes.gov.br/bitstream/capes/705091/2/3%20SI%20Progressao%20aritmetica%20e%20geometrica.pdf"],
+  ufsmEstatistica: ["UFSM · Caderno didático, Estatística", "https://educapes.capes.gov.br/bitstream/capes/705092/2/4%20SI%20Estati%cc%81stica.pdf"],
+  ufsmCombinatoria: ["UFSM · Caderno didático, Análise combinatória", "https://educapes.capes.gov.br/bitstream/capes/705095/2/5%20SII%20Analise%20Combinatoria.pdf"],
+  ufsmGeometria: ["UFSM · Caderno didático, Geometria espacial", "https://educapes.capes.gov.br/bitstream/capes/705096/2/1%20SIII%20Geometria%20Espacial.pdf"],
+  ufscBasica: ["UFSC · Matemática Básica (PNAP)", "https://educapes.capes.gov.br/bitstream/capes/145345/1/PNAP%20-%20Bacharelado%20-%20Matematica%20Basica.pdf"],
+  ufscInverno: ["UFSC · Curso de Inverno de Matemática Básica", "https://cursosdeferias.paginas.ufsc.br/files/2017/07/Apostila-MTMB-Inverno-PPGFSC.pdf"],
+  udesc: ["UDESC · Curso de Matemática Básica", "https://www.udesc.br/arquivos/ceplan/id_cpmenu/463/Apostila_Completa_2020_1580229206128_463.pdf"],
+  ifsc: ["IFSC · Matemática Aplicada", "https://educapes.capes.gov.br/bitstream/capes/206372/2/CST%20GP%20-%20Matem%C3%A1tica%20aplicada%20-%20MIOLO.pdf"],
+  ufpa: ["UFPA · Análise Combinatória e Probabilidade", "https://educapes.capes.gov.br/bitstream/capes/206367/2/Livro_analise_combinatoria.pdf"],
+  uepa: ["UEPA · Estatística", "https://educapes.capes.gov.br/bitstream/capes/747881/1/Livro%20Estat%C3%ADstica%20-%20UEPA.pdf"]
+} as const;
+const mat = (book: keyof typeof matematica, from: number, to: number, title: string, note: string): Reading => ({
+  title, note, source: matematica[book][0],
+  url: matematica[book][1] + "#page=" + from,
+  pages: "p. " + from + " a " + to + " do PDF"
 });
 
 export const readings: Record<string, Reading[]> = {
@@ -98,120 +110,100 @@ export const readings: Record<string, Reading[]> = {
     }
   ],
   "Matemática-1": [
-    obmep("A operação de divisão", "gvxdy8uig2oks.pdf", 11,
-      "Divisão exata e com resto, a partir de situações do dia a dia, com exemplos resolvidos."),
-    obmep("MDC e MMC", "8ex39lt2qn8kw.pdf", 6,
-      "Máximo divisor comum e mínimo múltiplo comum, com exemplos.")
+    mat("udesc", 2, 5, "Números e operações",
+      "Conjuntos numéricos, regra de sinais, contas e potências, direto ao ponto."),
+    mat("udesc", 14, 19, "Exercícios: expressões numéricas",
+      "Lista para praticar a ordem das contas, sinais, potências e raízes.")
   ],
   "Matemática-2": [
-    obmep("Frações: o primeiro contato", "pe1af30ybf4c8.pdf", 9,
-      "O que é uma fração e como ela representa partes de um todo."),
-    obmep("Operações com frações", "c74t0xdd1340g.pdf", 10,
-      "Continuação do material anterior, com exemplos resolvidos."),
-    obmep("Números irracionais e reais", "66fugp2pn6o0o.pdf", 5,
-      "Os números com infinitas casas decimais e o conjunto dos números reais.")
+    mat("udesc", 11, 13, "Operações com frações",
+      "Soma, subtração, multiplicação, divisão e MMC, com exercícios resolvidos."),
+    mat("ufscBasica", 63, 72, "Frações explicadas com calma",
+      "O que é fração, como ler, simplificar e fazer contas, com exemplos."),
+    mat("ufsmFuncoes", 15, 16, "Conjuntos numéricos",
+      "Naturais, inteiros, racionais, irracionais e reais.")
   ],
   "Matemática-3": [
-    obmep("A noção de razão", "a2lelc7rz94w0.pdf", 6,
-      "O que é razão, com muitos exercícios resolvidos."),
-    obmep("Números diretamente e inversamente proporcionais", "c89zmw0n6cgks.pdf", 4,
-      "Como reconhecer e usar os dois tipos de proporcionalidade."),
-    obmep("Regra de três simples e composta", "d9k71v53ba8k0.pdf", 9,
-      "O método passo a passo, com exemplos resolvidos.")
+    mat("ufscBasica", 79, 92, "Razão, proporção e regra de três",
+      "A explicação completa, com exemplos resolvidos de regra de três."),
+    mat("ifsc", 15, 19, "Resumo: razão, proporção e regra de três",
+      "Uma segunda explicação, mais curta.")
   ],
   "Matemática-4": [
-    obmep("Introdução à porcentagem", "ddyecs8bh1s8w.pdf", 5,
-      "A ideia de porcentagem desde o começo, com exemplos resolvidos."),
-    obmep("Porcentagem, aumentos e descontos", "9r1apxq69s00s.pdf", 5,
-      "Aumentos e descontos, o que o ENEM mais cobra neste tema.")
+    mat("ufscBasica", 93, 99, "Porcentagem",
+      "O que é porcentagem e como calcular aumentos e descontos, com exemplos resolvidos."),
+    mat("ifsc", 19, 22, "Resumo: porcentagem",
+      "Uma segunda explicação, mais curta, com exemplos.")
   ],
   "Matemática-5": [
-    obmep("Potências: a ideia e os primeiros exemplos", "diz3nzk5t5sgg.pdf", 11,
-      "O que é potência, com números naturais e frações, e exemplos resolvidos."),
-    obmep("Propriedades da potenciação", "czuxfdkva680c.pdf", 9,
-      "As propriedades das potências, explicadas com frações."),
-    obmep("Exercícios resolvidos com potências e raízes", "cp69vde3je8s4.pdf", 3,
-      "Mais difícil: expressões com potências e raízes, resolvidas passo a passo.")
+    mat("ufscBasica", 109, 122, "Potenciação e radiciação",
+      "As propriedades das potências e das raízes, uma por uma, com exemplos."),
+    mat("udesc", 4, 10, "Resumo: potências, raízes e racionalização",
+      "As regras reunidas, com exercícios resolvidos.")
   ],
   "Matemática-6": [
-    obmep("Equações de primeiro grau a uma variável", "5w5mm3k6nicko.pdf", 4,
-      "Como montar e resolver equações, com exemplos resolvidos.")
+    mat("udesc", 39, 40, "Equação do 1º grau",
+      "O que é uma equação e como resolver, com exercícios resolvidos."),
+    mat("ufscInverno", 13, 14, "Equações do 1º grau passo a passo",
+      "Como isolar a incógnita fazendo a mesma conta dos dois lados.")
   ],
   "Matemática-7": [
-    obmep("Equações do segundo grau: resultados básicos", "hdbg5325ylw8o.pdf", 12,
-      "O que é a equação do segundo grau e como achar as raízes."),
-    obmep("Sistemas de equações do 1º grau", "ddxv6wgo91k40.pdf", 6,
-      "Como resolver sistemas, com exemplos resolvidos.")
+    mat("udesc", 41, 44, "Equação do 2º grau",
+      "Equações completas e incompletas, Bhaskara e a relação entre coeficientes e raízes."),
+    mat("ufscInverno", 24, 26, "Sistemas de equações",
+      "Os métodos para resolver sistemas, como o da substituição.")
   ],
   "Matemática-8": [
-    obmep("O plano cartesiano", "c79yrburmegow.pdf", 10,
-      "A base para ler e desenhar gráficos."),
-    obmep("Função afim: noções básicas", "ht7q6u3su74kg.pdf", 11,
-      "A função de 1º grau e o seu gráfico."),
-    obmep("Função quadrática: definições, máximos e mínimos", "83bz2u7aae0w8.pdf", 5,
-      "A função de 2º grau e o seu maior ou menor valor."),
-    obmep("Gráfico da função quadrática e inequações", "a43rewocf8084.pdf", 8,
-      "A parábola e as inequações de segundo grau.")
+    mat("ufsmFuncoes", 35, 55, "Função do 1º grau",
+      "Gráfico, raiz, sinal e inequações, com questões de vestibular."),
+    mat("ufsmFuncoes", 56, 68, "Função do 2º grau",
+      "Raízes, parábola e vértice, com exercícios. O gabarito está no fim do PDF."),
+    mat("ufsmFuncoes", 23, 24, "Para revisar: plano cartesiano",
+      "Como marcar pontos e ler o plano.")
   ],
   "Matemática-9": [
-    obmep("Semelhança de triângulos", "5vlz1w30j008o.pdf", 13,
-      "Quando dois triângulos são semelhantes e como usar isso."),
-    obmep("Relações métricas no triângulo retângulo", "crmu793z9dkws.pdf", 13,
-      "As relações entre os lados do triângulo retângulo."),
-    obmep("Áreas de figuras planas", "8ecat29hza808.pdf", 12,
-      "Os resultados básicos sobre áreas."),
-    obmep("O número π e o comprimento do círculo", "8e7s0r7ec6g4c.pdf", 5,
-      "O que é π e como calcular o comprimento do círculo.")
+    mat("ufsmGeometria", 7, 31, "Tales, triângulos e quadriláteros",
+      "Semelhança, relações no triângulo retângulo e áreas, com exercícios."),
+    mat("ufsmGeometria", 32, 41, "Circunferência e círculo",
+      "Comprimento, área e setor circular, com exercícios.")
   ],
   "Matemática-10": [
-    obmep("Volumes e o princípio de Cavalieri", "coo40faiqnkss.pdf", 7,
-      "O que é volume e como comparar sólidos."),
-    obmep("Pirâmides", "7suqu1ob4bcwc.pdf", 6,
-      "Volume e área de pirâmides."),
-    obmep("Cilindro", "go2d4httl9ck8.pdf", 6,
-      "Volume e área do cilindro."),
-    obmep("Cone", "csffykj9zeo04.pdf", 6,
-      "Volume e área do cone."),
-    obmep("Esfera", "8155dzdqc7oc0.pdf", 5,
-      "Primeira parte do estudo da esfera.")
+    mat("ufsmGeometria", 50, 66, "Prismas, paralelepípedos e pirâmides",
+      "Áreas e volumes, com exercícios."),
+    mat("ufsmGeometria", 67, 88, "Cilindro, cone e esfera",
+      "Áreas e volumes, com questões de vestibular. O gabarito vem logo depois.")
   ],
   "Matemática-11": [
-    obmep("Razões trigonométricas no triângulo retângulo", "5paynopd1s84w.pdf", 7,
-      "Seno, cosseno e tangente no triângulo retângulo, com exemplos."),
-    obmep("Seno, cosseno e tangente", "d5aj0ixxyn4kg.pdf", 14,
-      "Continuação do estudo, no módulo de funções trigonométricas.")
+    mat("udesc", 52, 58, "Trigonometria: do triângulo ao ciclo",
+      "Seno, cosseno e tangente, ciclo trigonométrico, radianos e exercícios."),
+    mat("ufscInverno", 57, 64, "Aprofundamento: razões e identidades",
+      "Mais detalhado, com demonstrações e problemas. Leia depois do primeiro.")
   ],
   "Matemática-12": [
-    obmep("Progressões aritméticas", "gfuoof00on40o.pdf", 5,
-      "Definição e lei de formação da PA."),
-    obmep("Soma dos termos de uma PA", "c2ewtv1sh7ccg.pdf", 5,
-      "PAs de números inteiros e a soma dos termos."),
-    obmep("Progressões geométricas", "cosyyelb57kgs.pdf", 5,
-      "Definição e lei de formação da PG."),
-    obmep("Soma dos termos de uma PG finita", "ddz2r7g2g34sw.pdf", 4,
-      "A fórmula da soma, com exemplos resolvidos."),
-    obmep("Juros simples e compostos", "coves0w34rkk0.pdf", 7,
-      "Os dois tipos de juros, com muitos exercícios resolvidos.")
+    mat("ufsmProgressoes", 5, 19, "Progressão aritmética",
+      "Termo geral, propriedades e soma, com exercícios e gabarito."),
+    mat("ufsmProgressoes", 20, 36, "Progressão geométrica",
+      "Termo geral, soma finita e infinita, com questões de vestibular."),
+    mat("ifsc", 25, 31, "Juros simples",
+      "Fórmula e problemas resolvidos."),
+    mat("ifsc", 33, 38, "Juros compostos",
+      "Como os juros crescem sobre juros, com exemplos.")
   ],
   "Matemática-13": [
-    obmep("O princípio fundamental da contagem", "7sv28v642xc8k.pdf", 7,
-      "A base de toda a análise combinatória, com exemplos resolvidos."),
-    obmep("Arranjos e combinações simples", "dds0ww9e3tsgo.pdf", 9,
-      "Quando a ordem importa e quando não importa."),
-    obmep("O que é probabilidade?", "cwxho8oykn408.pdf", 7,
-      "A ideia de probabilidade, com exemplos resolvidos."),
-    obmep("Probabilidade: ferramentas básicas", "7t27369hjy80k.pdf", 7,
-      "As regras de cálculo mais usadas, com exemplos.")
+    mat("ufsmCombinatoria", 5, 29, "Contagem, arranjos, combinações e permutações",
+      "Do princípio fundamental da contagem aos exercícios de vestibular."),
+    mat("ufpa", 123, 130, "Probabilidade: experimento e espaço amostral",
+      "As ideias que vêm antes da conta de probabilidade."),
+    mat("ufpa", 134, 145, "Probabilidade",
+      "Como calcular, regra da adição e evento complementar. É um livro de graduação, mais formal.")
   ],
   "Matemática-14": [
-    obmep("Introdução à estatística", "a1ydsm2c13404.pdf", 15,
-      "Os primeiros conceitos de estatística, com exemplos."),
-    obmep("Interpretação e análise de gráficos", "da1t45b3e8840.pdf", 17,
-      "Leitura de gráficos, o que o ENEM mais cobra neste tema."),
-    obmep("Medidas de posição", "9qz47th3e7ksc.pdf", 6,
-      "Média, moda e mediana."),
-    obmep("Medidas de dispersão", "hslstwwv3tw08.pdf", 4,
-      "Variância e desvio padrão.")
+    mat("ufsmEstatistica", 13, 22, "Tabelas e gráficos",
+      "Gráficos de linha, coluna e setor, com exercícios de leitura."),
+    mat("uepa", 19, 33, "Média, mediana e moda",
+      "Aulas 2 e 3: como calcular e o que cada medida mostra, com atividades."),
+    mat("uepa", 48, 54, "Desvio padrão e variância",
+      "Aula 7: como medir se os dados estão próximos ou espalhados.")
   ]
 };
 
