@@ -1,0 +1,762 @@
+{
+ "Matemática-1": [
+  {
+   "title": "Fundamentos da Matemática",
+   "url": "https://www.youtube.com/watch?v=JQfJMJrV5Bk",
+   "start": 0
+  }
+ ],
+ "Matemática-2": [
+  {
+   "title": "Fundamentos da Matemática",
+   "url": "https://www.youtube.com/watch?v=JQfJMJrV5Bk",
+   "start": 0
+  }
+ ],
+ "Matemática-3": [
+  {
+   "title": "Razão, Proporção e Regra de Três",
+   "url": "https://www.youtube.com/watch?v=L5wWp81p96Q&t=9418s",
+   "start": 9418
+  }
+ ],
+ "Matemática-4": [
+  {
+   "title": "Porcentagem",
+   "url": "https://www.youtube.com/watch?v=cKjisDmnM4Q",
+   "start": 0
+  }
+ ],
+ "Matemática-5": [
+  {
+   "title": "Fundamentos da Matemática",
+   "url": "https://www.youtube.com/watch?v=JQfJMJrV5Bk",
+   "start": 0
+  }
+ ],
+ "Matemática-6": [
+  {
+   "title": "Fundamentos da Álgebra e Equações",
+   "url": "https://www.youtube.com/watch?v=L5wWp81p96Q&t=19161s",
+   "start": 19161
+  }
+ ],
+ "Matemática-7": [
+  {
+   "title": "Sistemas de Equações",
+   "url": "https://www.youtube.com/watch?v=EFpYOZSBTHg",
+   "start": 0
+  },
+  {
+   "title": "Função do Segundo Grau",
+   "url": "https://www.youtube.com/watch?v=yzvvvjPlBxg",
+   "start": 0
+  }
+ ],
+ "Matemática-8": [
+  {
+   "title": "Função do Primeiro Grau",
+   "url": "https://www.youtube.com/watch?v=QQiVQJtFMnI",
+   "start": 0
+  },
+  {
+   "title": "Função do Segundo Grau",
+   "url": "https://www.youtube.com/watch?v=yzvvvjPlBxg",
+   "start": 0
+  }
+ ],
+ "Matemática-9": [
+  {
+   "title": "Geometria Plana",
+   "url": "https://www.youtube.com/watch?v=vzvROE_O6X8",
+   "start": 0
+  }
+ ],
+ "Matemática-10": [
+  {
+   "title": "Geometria Espacial",
+   "url": "https://www.youtube.com/watch?v=L5wWp81p96Q&t=36809s",
+   "start": 36809
+  }
+ ],
+ "Matemática-11": [
+  {
+   "title": "Trigonometria",
+   "url": "https://www.youtube.com/watch?v=1duUBUleN2I",
+   "start": 0
+  },
+  {
+   "title": "Função Trigonométrica",
+   "url": "https://www.youtube.com/watch?v=1AZtGRbhrSc&t=21483s",
+   "start": 21483
+  }
+ ],
+ "Matemática-12": [
+  {
+   "title": "Sequências e Progressões",
+   "url": "https://www.youtube.com/watch?v=L5wWp81p96Q&t=24179s",
+   "start": 24179
+  },
+  {
+   "title": "Matemática Financeira Básica",
+   "url": "https://www.youtube.com/watch?v=r9RFtuB_VQ0",
+   "start": 0
+  },
+  {
+   "title": "Matemática Financeira Avançada",
+   "url": "https://www.youtube.com/watch?v=1AZtGRbhrSc&t=24622s",
+   "start": 24622
+  }
+ ],
+ "Matemática-13": [
+  {
+   "title": "Análise Combinatória",
+   "url": "https://www.youtube.com/watch?v=vBhhE-Y6YYs",
+   "start": 0
+  },
+  {
+   "title": "Probabilidade",
+   "url": "https://www.youtube.com/watch?v=1AZtGRbhrSc&t=17691s",
+   "start": 17691
+  }
+ ],
+ "Matemática-14": [
+  {
+   "title": "Estatística e Análise de Dados",
+   "url": "https://www.youtube.com/watch?v=ZxTFrlkzlRU",
+   "start": 0
+  }
+ ],
+ "Física-1": [
+  {
+   "title": "Grandezas e Medidas",
+   "url": "https://www.youtube.com/watch?v=L5wWp81p96Q&t=15032s",
+   "start": 15032
+  }
+ ],
+ "Física-2": [
+  {
+   "title": "Cinemática I",
+   "url": "https://www.youtube.com/watch?v=M3Bbg1bginM",
+   "start": 0
+  }
+ ],
+ "Física-3": [
+  {
+   "title": "Cinemática I",
+   "url": "https://www.youtube.com/watch?v=M3Bbg1bginM",
+   "start": 0
+  }
+ ],
+ "Física-4": [
+  {
+   "title": "Cinemática I",
+   "url": "https://www.youtube.com/watch?v=M3Bbg1bginM",
+   "start": 0
+  }
+ ],
+ "Física-5": [
+  {
+   "title": "Cinemática I",
+   "url": "https://www.youtube.com/watch?v=M3Bbg1bginM",
+   "start": 0
+  }
+ ],
+ "Física-6": [
+  {
+   "title": "Dinâmica I",
+   "url": "https://www.youtube.com/watch?v=b90GgXchJ28",
+   "start": 0
+  }
+ ],
+ "Física-7": [
+  {
+   "title": "Energia e suas Transformações",
+   "url": "https://www.youtube.com/watch?v=8kH1oxiolFk&t=1353s",
+   "start": 1353
+  },
+  {
+   "title": "Potência e Eficiência",
+   "url": "https://www.youtube.com/watch?v=8kH1oxiolFk&t=4569s",
+   "start": 4569
+  },
+  {
+   "title": "Dinâmica III",
+   "url": "https://www.youtube.com/watch?v=8kH1oxiolFk&t=1886s",
+   "start": 1886
+  }
+ ],
+ "Física-8": [
+  {
+   "title": "Dinâmica III",
+   "url": "https://www.youtube.com/watch?v=8kH1oxiolFk&t=1886s",
+   "start": 1886
+  }
+ ],
+ "Física-10": [
+  {
+   "title": "Ondulatória I",
+   "url": "https://www.youtube.com/watch?v=8kH1oxiolFk&t=35365s",
+   "start": 35365
+  }
+ ],
+ "Física-11": [
+  {
+   "title": "Termologia I",
+   "url": "https://www.youtube.com/watch?v=8kH1oxiolFk&t=8231s",
+   "start": 8231
+  }
+ ],
+ "Física-12": [
+  {
+   "title": "Eletrostática",
+   "url": "https://www.youtube.com/watch?v=M_Cnr1w7-xQ",
+   "start": 0
+  },
+  {
+   "title": "Eletrodinâmica I",
+   "url": "https://www.youtube.com/watch?v=C5496b0TJaY",
+   "start": 0
+  }
+ ],
+ "Física-13": [
+  {
+   "title": "Eletrodinâmica I",
+   "url": "https://www.youtube.com/watch?v=C5496b0TJaY",
+   "start": 0
+  }
+ ],
+ "Física-14": [
+  {
+   "title": "Eletrodinâmica I",
+   "url": "https://www.youtube.com/watch?v=C5496b0TJaY",
+   "start": 0
+  },
+  {
+   "title": "Eletrodinâmica II",
+   "url": "https://www.youtube.com/watch?v=j-oXILXC32k&t=96s",
+   "start": 96
+  }
+ ],
+ "Química-1": [
+  {
+   "title": "Propriedades da Matéria",
+   "url": "https://www.youtube.com/watch?v=_EQm0Rg30lE&t=897s",
+   "start": 897
+  }
+ ],
+ "Química-2": [
+  {
+   "title": "Processos de Separação de Misturas",
+   "url": "https://www.youtube.com/watch?v=8OKgg3CWmUM",
+   "start": 0
+  }
+ ],
+ "Química-3": [
+  {
+   "title": "Atomística",
+   "url": "https://www.youtube.com/watch?v=vsFwz0Iiorc",
+   "start": 0
+  }
+ ],
+ "Química-4": [
+  {
+   "title": "Tabela Periódica e suas Propriedades",
+   "url": "https://www.youtube.com/watch?v=vsFwz0Iiorc&t=1182s",
+   "start": 1182
+  }
+ ],
+ "Química-6": [
+  {
+   "title": "Química Inorgânica",
+   "url": "https://www.youtube.com/watch?v=riQoW22yMO4",
+   "start": 0
+  }
+ ],
+ "Química-7": [
+  {
+   "title": "Reações Químicas",
+   "url": "https://www.youtube.com/watch?v=_EQm0Rg30lE&t=8690s",
+   "start": 8690
+  }
+ ],
+ "Química-8": [
+  {
+   "title": "Estequiometria",
+   "url": "https://www.youtube.com/watch?v=x1tx_KZZW1M",
+   "start": 0
+  }
+ ],
+ "Química-9": [
+  {
+   "title": "Soluções",
+   "url": "https://www.youtube.com/watch?v=_EQm0Rg30lE&t=14336s",
+   "start": 14336
+  }
+ ],
+ "Química-10": [
+  {
+   "title": "Termoquímica",
+   "url": "https://www.youtube.com/watch?v=_EQm0Rg30lE&t=21484s",
+   "start": 21484
+  },
+  {
+   "title": "Cinética Química",
+   "url": "https://www.youtube.com/watch?v=_EQm0Rg30lE&t=26764s",
+   "start": 26764
+  }
+ ],
+ "Química-11": [
+  {
+   "title": "Equilíbrio Químico",
+   "url": "https://www.youtube.com/watch?v=_EQm0Rg30lE&t=28137s",
+   "start": 28137
+  }
+ ],
+ "Química-12": [
+  {
+   "title": "Eletroquímica",
+   "url": "https://www.youtube.com/watch?v=_EQm0Rg30lE&t=31542s",
+   "start": 31542
+  }
+ ],
+ "Química-13": [
+  {
+   "title": "Química Orgânica I",
+   "url": "https://www.youtube.com/watch?v=_EQm0Rg30lE&t=17871s",
+   "start": 17871
+  },
+  {
+   "title": "Química Orgânica II",
+   "url": "https://www.youtube.com/watch?v=_EQm0Rg30lE&t=34953s",
+   "start": 34953
+  }
+ ],
+ "Biologia-2": [
+  {
+   "title": "Citologia e Moléculas da Vida",
+   "url": "https://www.youtube.com/watch?v=I6XycvmojEo",
+   "start": 0
+  }
+ ],
+ "Biologia-3": [
+  {
+   "title": "Citologia e Moléculas da Vida",
+   "url": "https://www.youtube.com/watch?v=I6XycvmojEo",
+   "start": 0
+  },
+  {
+   "title": "Metabolismo Energético",
+   "url": "https://www.youtube.com/watch?v=gdIH-k7szmA&t=6459s",
+   "start": 6459
+  }
+ ],
+ "Biologia-4": [
+  {
+   "title": "Biologia Molecular",
+   "url": "https://www.youtube.com/watch?v=gdIH-k7szmA&t=16632s",
+   "start": 16632
+  }
+ ],
+ "Biologia-5": [
+  {
+   "title": "Genética",
+   "url": "https://www.youtube.com/watch?v=b7qqC1nv9n4",
+   "start": 0
+  }
+ ],
+ "Biologia-6": [
+  {
+   "title": "Evolução, Forma e Função dos Seres Vivos",
+   "url": "https://www.youtube.com/watch?v=lyTTSvcF0is",
+   "start": 0
+  }
+ ],
+ "Biologia-7": [
+  {
+   "title": "Fisiologia Humana",
+   "url": "https://www.youtube.com/watch?v=gdIH-k7szmA&t=24415s",
+   "start": 24415
+  }
+ ],
+ "Biologia-8": [
+  {
+   "title": "Botânica",
+   "url": "https://www.youtube.com/watch?v=0QoqAjdfsPM",
+   "start": 0
+  }
+ ],
+ "Biologia-9": [
+  {
+   "title": "Ecologia",
+   "url": "https://www.youtube.com/watch?v=gdIH-k7szmA&t=40988s",
+   "start": 40988
+  },
+  {
+   "title": "Impactos e Problemas Ambientais",
+   "url": "https://www.youtube.com/watch?v=gdIH-k7szmA&t=41340s",
+   "start": 41340
+  }
+ ],
+ "Biologia-10": [
+  {
+   "title": "Biotecnologia",
+   "url": "https://www.youtube.com/watch?v=gdIH-k7szmA&t=21480s",
+   "start": 21480
+  }
+ ],
+ "Biologia-11": [
+  {
+   "title": "Saúde e Patologias",
+   "url": "https://www.youtube.com/watch?v=gdIH-k7szmA&t=34523s",
+   "start": 34523
+  }
+ ],
+ "Português-1": [
+  {
+   "title": "Semântica e Construção de Sentido",
+   "url": "https://www.youtube.com/watch?v=2KOeuUxGeNU&t=21366s",
+   "start": 21366
+  },
+  {
+   "title": "Mecanismos de Coesão e Coerência",
+   "url": "https://www.youtube.com/watch?v=2KOeuUxGeNU&t=20468s",
+   "start": 20468
+  }
+ ],
+ "Português-2": [
+  {
+   "title": "Gêneros Textuais",
+   "url": "https://www.youtube.com/watch?v=2KOeuUxGeNU&t=16347s",
+   "start": 16347
+  },
+  {
+   "title": "Tipologia Textual",
+   "url": "https://www.youtube.com/watch?v=2KOeuUxGeNU&t=10686s",
+   "start": 10686
+  },
+  {
+   "title": "Progressão Temática e Organização Textual",
+   "url": "https://www.youtube.com/watch?v=2KOeuUxGeNU&t=18887s",
+   "start": 18887
+  }
+ ],
+ "Português-8": [
+  {
+   "title": "Mecanismos de Coesão e Coerência",
+   "url": "https://www.youtube.com/watch?v=2KOeuUxGeNU&t=20468s",
+   "start": 20468
+  }
+ ],
+ "Português-9": [
+  {
+   "title": "Figuras de Linguagem",
+   "url": "https://www.youtube.com/watch?v=ekZi8MYe06g",
+   "start": 0
+  },
+  {
+   "title": "Semântica e Construção de Sentido",
+   "url": "https://www.youtube.com/watch?v=2KOeuUxGeNU&t=21366s",
+   "start": 21366
+  }
+ ],
+ "Português-10": [
+  {
+   "title": "Variação Linguística",
+   "url": "https://www.youtube.com/watch?v=2KOeuUxGeNU&t=5062s",
+   "start": 5062
+  }
+ ],
+ "Português-11": [
+  {
+   "title": "Literatura",
+   "url": "https://www.youtube.com/watch?v=K3g7l1hIREw&t=237s",
+   "start": 237
+  }
+ ],
+ "História-1": [
+  {
+   "title": "Antiguidade",
+   "url": "https://www.youtube.com/watch?v=ANBvYmLryck&t=1402s",
+   "start": 1402
+  }
+ ],
+ "História-2": [
+  {
+   "title": "Idade Média",
+   "url": "https://www.youtube.com/watch?v=ANBvYmLryck&t=10894s",
+   "start": 10894
+  }
+ ],
+ "História-3": [
+  {
+   "title": "Idade Moderna",
+   "url": "https://www.youtube.com/watch?v=m1pV7-cg3vM&t=1764s",
+   "start": 1764
+  }
+ ],
+ "História-4": [
+  {
+   "title": "Expansão Marítima",
+   "url": "https://www.youtube.com/watch?v=7HEKqvV2JiU&t=1222s",
+   "start": 1222
+  }
+ ],
+ "História-5": [
+  {
+   "title": "Brasil Colônia",
+   "url": "https://www.youtube.com/watch?v=7HEKqvV2JiU&t=2145s",
+   "start": 2145
+  }
+ ],
+ "História-6": [
+  {
+   "title": "Idade Moderna",
+   "url": "https://www.youtube.com/watch?v=m1pV7-cg3vM&t=1764s",
+   "start": 1764
+  }
+ ],
+ "História-7": [
+  {
+   "title": "Brasil Império",
+   "url": "https://www.youtube.com/watch?v=7HEKqvV2JiU&t=8212s",
+   "start": 8212
+  },
+  {
+   "title": "República Velha",
+   "url": "https://www.youtube.com/watch?v=7HEKqvV2JiU&t=10471s",
+   "start": 10471
+  },
+  {
+   "title": "Era Vargas",
+   "url": "https://www.youtube.com/watch?v=rkntaBgOg7g",
+   "start": 0
+  },
+  {
+   "title": "Período Democrático (1945–1964)",
+   "url": "https://www.youtube.com/watch?v=7HEKqvV2JiU&t=12005s",
+   "start": 12005
+  }
+ ],
+ "História-8": [
+  {
+   "title": "Imperialismo",
+   "url": "https://www.youtube.com/watch?v=5pKEsW0HBUo&t=686s",
+   "start": 686
+  },
+  {
+   "title": "Primeira Guerra Mundial",
+   "url": "https://www.youtube.com/watch?v=5pKEsW0HBUo&t=2630s",
+   "start": 2630
+  },
+  {
+   "title": "Período Entre-Guerras",
+   "url": "https://www.youtube.com/watch?v=5pKEsW0HBUo&t=6967s",
+   "start": 6967
+  },
+  {
+   "title": "Segunda Guerra Mundial",
+   "url": "https://www.youtube.com/watch?v=5pKEsW0HBUo&t=8029s",
+   "start": 8029
+  },
+  {
+   "title": "Guerra Fria",
+   "url": "https://www.youtube.com/watch?v=5pKEsW0HBUo&t=9454s",
+   "start": 9454
+  }
+ ],
+ "História-9": [
+  {
+   "title": "Regime Militar",
+   "url": "https://www.youtube.com/watch?v=7HEKqvV2JiU&t=12432s",
+   "start": 12432
+  }
+ ],
+ "Geografia-1": [
+  {
+   "title": "Cartografia",
+   "url": "https://www.youtube.com/watch?v=tkn-YU7rleQ&t=18746s",
+   "start": 18746
+  }
+ ],
+ "Geografia-2": [
+  {
+   "title": "Geologia",
+   "url": "https://www.youtube.com/watch?v=tkn-YU7rleQ&t=325s",
+   "start": 325
+  },
+  {
+   "title": "Relevo e Solos",
+   "url": "https://www.youtube.com/watch?v=tkn-YU7rleQ&t=6478s",
+   "start": 6478
+  }
+ ],
+ "Geografia-3": [
+  {
+   "title": "Biomas",
+   "url": "https://www.youtube.com/watch?v=8bUVI_iE6zk",
+   "start": 0
+  },
+  {
+   "title": "Meio Ambiente e Fenômenos Climáticos",
+   "url": "https://www.youtube.com/watch?v=y251SzkpdJw",
+   "start": 0
+  }
+ ],
+ "Geografia-6": [
+  {
+   "title": "Geografia Agrária",
+   "url": "https://www.youtube.com/watch?v=7DXuzcD5erI",
+   "start": 0
+  },
+  {
+   "title": "Indústria e Industrialização",
+   "url": "https://www.youtube.com/watch?v=3Xtl1HCHR-A&t=827s",
+   "start": 827
+  }
+ ],
+ "Geografia-7": [
+  {
+   "title": "Geopolítica e Ordem Internacional",
+   "url": "https://www.youtube.com/watch?v=3Xtl1HCHR-A&t=16555s",
+   "start": 16555
+  }
+ ],
+ "Geografia-8": [
+  {
+   "title": "Globalização",
+   "url": "https://www.youtube.com/watch?v=3Xtl1HCHR-A&t=10942s",
+   "start": 10942
+  },
+  {
+   "title": "Capitalismo e Sistemas Econômicos",
+   "url": "https://www.youtube.com/watch?v=3Xtl1HCHR-A&t=1345s",
+   "start": 1345
+  }
+ ],
+ "Geografia-9": [
+  {
+   "title": "Meio Ambiente e Fenômenos Climáticos",
+   "url": "https://www.youtube.com/watch?v=y251SzkpdJw",
+   "start": 0
+  }
+ ],
+ "Redação-1": [
+  {
+   "title": "Procedimentos Pré-Textuais",
+   "url": "https://www.youtube.com/watch?v=5rQSd5PTO40&t=1346s",
+   "start": 1346
+  }
+ ],
+ "Redação-2": [
+  {
+   "title": "Procedimentos Pré-Textuais",
+   "url": "https://www.youtube.com/watch?v=5rQSd5PTO40&t=1346s",
+   "start": 1346
+  }
+ ],
+ "Redação-4": [
+  {
+   "title": "Desenvolvimento Perfeito",
+   "url": "https://www.youtube.com/watch?v=5pHR0zpLNSY",
+   "start": 0
+  }
+ ],
+ "Redação-5": [
+  {
+   "title": "Repertórios Socioculturais",
+   "url": "https://www.youtube.com/watch?v=kxuIdTuyb58",
+   "start": 0
+  }
+ ],
+ "Redação-6": [
+  {
+   "title": "Desenvolvimento Perfeito",
+   "url": "https://www.youtube.com/watch?v=5pHR0zpLNSY",
+   "start": 0
+  }
+ ],
+ "Redação-7": [
+  {
+   "title": "Conclusão Perfeita",
+   "url": "https://www.youtube.com/watch?v=T029xSEwv7c",
+   "start": 0
+  }
+ ],
+ "Redação-8": [
+  {
+   "title": "Domínio da Norma Culta (Competência 1)",
+   "url": "https://www.youtube.com/watch?v=JieTN96XwrU",
+   "start": 0
+  }
+ ],
+ "Filosofia-1": [
+  {
+   "title": "Contratualistas (Filosofia Política Moderna)",
+   "url": "https://www.youtube.com/watch?v=GztC6ZBNjsQ&t=23209s",
+   "start": 23209
+  }
+ ],
+ "Filosofia-2": [
+  {
+   "title": "Aristóteles",
+   "url": "https://www.youtube.com/watch?v=OKu6_E6dEUs&t=20959s",
+   "start": 20959
+  },
+  {
+   "title": "Kant",
+   "url": "https://www.youtube.com/watch?v=GztC6ZBNjsQ&t=24779s",
+   "start": 24779
+  }
+ ],
+ "Filosofia-3": [
+  {
+   "title": "Pré-Socráticos",
+   "url": "https://www.youtube.com/watch?v=OKu6_E6dEUs&t=7686s",
+   "start": 7686
+  },
+  {
+   "title": "Sócrates e os Sofistas",
+   "url": "https://www.youtube.com/watch?v=OKu6_E6dEUs&t=11166s",
+   "start": 11166
+  },
+  {
+   "title": "Platão",
+   "url": "https://www.youtube.com/watch?v=OKu6_E6dEUs&t=14662s",
+   "start": 14662
+  },
+  {
+   "title": "Aristóteles",
+   "url": "https://www.youtube.com/watch?v=OKu6_E6dEUs&t=20959s",
+   "start": 20959
+  }
+ ],
+ "Filosofia-4": [
+  {
+   "title": "Racionalismo e Empirismo",
+   "url": "https://www.youtube.com/watch?v=GztC6ZBNjsQ&t=15817s",
+   "start": 15817
+  }
+ ],
+ "Filosofia-5": [
+  {
+   "title": "Filosofia Medieval (Patrística e Escolástica)",
+   "url": "https://www.youtube.com/watch?v=GztC6ZBNjsQ&t=1024s",
+   "start": 1024
+  }
+ ],
+ "Filosofia-6": [
+  {
+   "title": "Filosofia Contemporânea",
+   "url": "https://www.youtube.com/watch?v=GztC6ZBNjsQ&t=34042s",
+   "start": 34042
+  }
+ ],
+ "Filosofia-7": [
+  {
+   "title": "Aristóteles",
+   "url": "https://www.youtube.com/watch?v=OKu6_E6dEUs&t=20959s",
+   "start": 20959
+  }
+ ]
+}

@@ -35,3 +35,12 @@
 @media (pointer: coarse) and (max-width: 900px) {
   .topic-reading-frame { display: none; }
 }
+.topic-videos { margin: 14px 0 12px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--soft); }
+.topic-videos h3 { display: flex; align-items: center; gap: 6px; margin: 0 0 8px; font-size: 14px; }
+.topic-videos ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.topic-videos li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.topic-videos a { font-weight: 700; font-size: 13px; color: #5142ac; text-underline-offset: .14em; }
+.dark .topic-videos a { color: #c8bdff; }
+.topic-videos a svg { display: inline; vertical-align: middle; }
+.topic-videos li span, .topic-videos p { font-size: 12px; color: var(--muted); }
+.topic-videos p { margin: 8px 0 0; line-height: 1.5; }

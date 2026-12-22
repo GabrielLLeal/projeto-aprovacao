@@ -33,3 +33,20 @@ test("os temas de Cinemática têm leitura e o vínculo usa o id do currículo",
   assert.equal(readingsFor({ id: "local-123", curriculumId: "Física-2" }), readings["Física-2"]);
   assert.deepEqual(readingsFor({ id: "Matemática-1" }), []);
 });
+
+test("aulas em vídeo apontam para temas existentes e para o YouTube", async () => {
+  const { readFileSync } = await import("node:fs");
+  const videos = JSON.parse(readFileSync(new URL("../src/reading/videos.json", import.meta.url), "utf8"));
+  assert.ok(Object.keys(videos).length > 0);
+  for (const [topicId, items] of Object.entries(videos)) {
+    assert.ok(topicIds.has(topicId), topicId + " não existe no currículo");
+    for (const item of items) {
+      assert.ok(item.title?.trim(), topicId + " · título");
+      const url = new URL(item.url);
+      assert.equal(url.protocol, "https:", topicId);
+      assert.equal(url.hostname, "www.youtube.com", topicId);
+      assert.ok(url.searchParams.get("v"), topicId + " · vídeo");
+      assert.equal(item.start, Number(url.searchParams.get("t")?.replace("s", "") ?? 0), topicId + " · início");
+    }
+  }
+});
