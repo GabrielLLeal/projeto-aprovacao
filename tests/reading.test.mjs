@@ -31,7 +31,7 @@ test("os temas de Cinemática têm leitura e o vínculo usa o id do currículo",
     assert.ok(readingsFor({ id }).length > 0, id);
   }
   assert.equal(readingsFor({ id: "local-123", curriculumId: "Física-2" }), readings["Física-2"]);
-  assert.deepEqual(readingsFor({ id: "Matemática-1" }), []);
+  assert.deepEqual(readingsFor({ id: "tema-sem-leitura" }), []);
 });
 
 test("aulas em vídeo apontam para temas existentes e para o YouTube", async () => {
