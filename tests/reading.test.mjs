@@ -42,6 +42,7 @@ test("aulas em vídeo apontam para temas existentes e para o YouTube", async () 
     assert.ok(topicIds.has(topicId), topicId + " não existe no currículo");
     for (const item of items) {
       assert.ok(item.title?.trim(), topicId + " · título");
+      assert.ok(item.source?.trim(), topicId + " · canal");
       const url = new URL(item.url);
       assert.equal(url.protocol, "https:", topicId);
       assert.equal(url.hostname, "www.youtube.com", topicId);

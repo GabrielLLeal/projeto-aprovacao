@@ -57,11 +57,11 @@ export function TopicReading({ topic, focus, onPractice }: Props) {
             <a href={video.url} target="_blank" rel="noopener noreferrer">
               Assistir aula: {video.title} <ExternalLink size={13} aria-hidden="true"/>
             </a>
-            <span>{startLabel(video.start)}</span>
+            <span>{video.source} · {startLabel(video.start)}</span>
           </li>
         ))}
       </ul>
-      <p>Aulas gratuitas indicadas no Checklist ENEM 2027 da Plataforma Assaad. O vídeo abre no ponto em que o assunto começa; quando a aula mudar de assunto, volte para cá.</p>
+      <p>Aulas gratuitas no YouTube. O vídeo abre no ponto em que o assunto começa; quando a aula mudar de assunto, volte para cá.</p>
     </div>}
     <div className="row-actions">
       {reading && <a className="secondary-button" href={reading.url} target="_blank" rel="noopener noreferrer">

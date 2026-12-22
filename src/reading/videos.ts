@@ -1,8 +1,8 @@
-// Aulas gratuitas no YouTube indicadas no Checklist ENEM 2027 da Plataforma Assaad.
+// Aulas gratuitas no YouTube: canal Universo Narrado (Física e Matemática) e Checklist ENEM 2027 da Plataforma Assaad.
 // O link já abre no minuto em que o assunto começa (parâmetro t).
 import videos from "./videos.json";
 
-export type Video = { title: string; url: string; start: number };
+export type Video = { title: string; url: string; start: number; source: string };
 
 const byTopic = videos as Record<string, Video[]>;
 
