@@ -1,0 +1,22 @@
+.essay-list h2, .essay-form h2, .essay-check h2 { margin: 0; }
+.essay-list ul, .repertoire-list { list-style: none; margin: .75rem 0 0; padding: 0; }
+.essay-list li, .repertoire-list li { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .85rem 0; border-top: 1px solid var(--line); }
+.essay-list li > div, .repertoire-list li > div { display: grid; gap: .2rem; min-width: 0; overflow-wrap: anywhere; }
+.essay-list small, .repertoire-list small { font-size: .875rem; color: var(--muted); }
+.essay-list li button { flex: none; }
+.essay-bar { display: flex; justify-content: space-between; gap: .75rem; margin-bottom: 1rem; }
+.essay-form > form { margin-top: 1rem; }
+.essay-form summary { cursor: pointer; font-weight: 650; padding: .5rem 0; }
+.essay-form .muted, .essay-check .muted { font-size: .875rem; }
+.essay-check fieldset { border: 0; border-top: 1px solid var(--line); margin: 0; padding: .85rem 0; }
+.essay-check legend { float: left; width: 100%; padding: 0 0 .35rem; font-weight: 700; }
+.essay-check fieldset label { clear: both; display: flex; flex-direction: row; align-items: flex-start; gap: .65rem; margin: 0; padding: .4rem 0; font-size: .9375rem; font-weight: 400; line-height: 1.5; color: var(--text); cursor: pointer; }
+.essay-check input[type="checkbox"] { flex: none; width: 1.1rem; height: 1.1rem; margin: .15rem 0 0; accent-color: #7567e8; }
+.essay-heavy { margin: .25rem 0 1rem; padding: .85rem 1rem; border-radius: .6rem; background: #f9ecda; color: #784515; font-size: .9375rem; }
+.essay-heavy p { margin: .25rem 0 0; }
+.essay-heavy ul { margin: .5rem 0 0; padding-left: 1.1rem; }
+.essay-heavy li { margin-top: .35rem; overflow-wrap: anywhere; }
+.dark .essay-heavy { background: #483422; color: #ffcf95; }
+.essay-form label { font-size: .875rem; }
+.essay-form input, .essay-form textarea { font-size: 1rem; font-weight: 400; }
+.repertoire-list span { font-size: .9375rem; }

@@ -14,7 +14,11 @@ export type PlanTask = {
   pinned?: string;  // dia escolhido pelo aluno
   doneAt?: string;  // dia em que o tema foi concluído estudando
 };
-export type DayState = { date: string; swapped: string[]; extra: number };
+export type DayState = {
+  date: string; swapped: string[]; extra: number;
+  reviewed?: string[];  // temas revisados hoje
+  noReview?: boolean;   // o aluno dispensou a revisão de hoje
+};
 
 const weekdays = ["Domingo", "Segunda", "Terça", "Quarta", "Quinta", "Sexta", "Sábado"];
 const subjectOrder = ["Matemática", "Português", "Redação", "Biologia", "História", "Química", "Geografia", "Física", "Filosofia"];
@@ -44,14 +48,23 @@ export function studyDaysBetween(from: string, to: string, days: string[]): numb
 type DayInput = {
   topics: Topic[]; tasks: PlanTask[]; unlocked: (topic: Topic) => boolean;
   today: string; perDay: number; day: DayState; days: string[]; essentialOnly?: boolean;
+  reviews?: string[];  // temas com revisão vencida, da mais antiga para a mais nova
 };
 
-export function planDay({ topics, tasks, unlocked, today, perDay, day, days, essentialOnly }: DayInput) {
+/** A revisão ocupa uma das vagas do dia. Com um tema só por dia, ela é opcional e não trava o avanço. */
+export const newPerDay = (perDay: number) => Math.max(1, perDay - 1);
+
+export function planDay({ topics, tasks, unlocked, today, perDay, day, days, essentialOnly, reviews = [] }: DayInput) {
   const byTopic = new Map(tasks.map(task => [task.topicId, task]));
   const statusOf = (topic: Topic) => byTopic.get(topic.id)?.status ?? "pendente";
-  const { swapped, extra } = day.date === today ? day : { swapped: [] as string[], extra: 0 };
+  const { swapped, extra, reviewed = [], noReview = false }: DayState = day.date === today ? day : { date: today, swapped: [], extra: 0 };
   const doneToday = topics.filter(topic => statusOf(topic) === "concluído" && byTopic.get(topic.id)?.doneAt === today);
-  const goal = (isStudyDay(today, days) ? perDay : 0) + extra;
+  const studyDay = isStudyDay(today, days);
+  const due = reviews.map(id => topics.find(topic => topic.id === id))
+    .filter((topic): topic is Topic => Boolean(topic) && statusOf(topic!) === "concluído" && !reviewed.includes(topic!.id));
+  const review = studyDay && !noReview && !reviewed.length ? due[0] : undefined;
+  const reviewSlot = studyDay && perDay > 1 && (review || reviewed.length) ? 1 : 0;
+  const goal = (studyDay ? perDay - reviewSlot : 0) + extra;
 
   const open = topics.filter(topic =>
     !["concluído", "pulado"].includes(statusOf(topic)) && unlocked(topic) && !swapped.includes(topic.id) &&
@@ -86,7 +99,10 @@ export function planDay({ topics, tasks, unlocked, today, perDay, day, days, ess
       used.add(topic.subject);
     }
   }
-  return { picks, doneToday: doneToday.length, goal, more: queue.some(topic => !picks.includes(topic)) };
+  return {
+    picks, doneToday: doneToday.length, goal, more: queue.some(topic => !picks.includes(topic)),
+    review, reviewedToday: reviewed.length, moreReviews: due.length - (review ? 1 : 0)
+  };
 }
 
 export type PaceInput = { today: string; exam: string; days: string[]; perDay: number; remaining: number };
@@ -98,10 +114,11 @@ export function paceFor({ today, exam, days, perDay, remaining }: PaceInput) {
   const contentEnd = addDays(exam, -reserve);
   const studyDays = studyDaysBetween(today, contentEnd, days);
   const needed = remaining ? (studyDays ? remaining / studyDays : Infinity) : 0;
+  const capacity = newPerDay(perDay);
 
   let finish = today;
   if (days.length || remaining) {
-    let left = Math.ceil(remaining / perDay);
+    let left = Math.ceil(remaining / capacity);
     for (let guard = 0; left > 0 && guard < 3650; guard++) {
       if (isStudyDay(finish, days) && --left === 0) break;
       finish = addDays(finish, 1);
@@ -109,8 +126,8 @@ export function paceFor({ today, exam, days, perDay, remaining }: PaceInput) {
   }
   const status: "concluído" | "encerrado" | "com folga" | "no ritmo" | "apertado" =
     !remaining ? "concluído" : daysLeft <= 0 ? "encerrado" :
-    needed > perDay ? "apertado" : needed <= perDay / 2 ? "com folga" : "no ritmo";
-  return { daysLeft, reserve, contentEnd, needed, finish, status, suggested: Math.ceil(needed) };
+    needed > capacity ? "apertado" : needed <= capacity / 2 ? "com folga" : "no ritmo";
+  return { daysLeft, reserve, contentEnd, needed, finish, status, suggested: Math.ceil(needed) + 1 };
 }
 
 export function paceLabel(needed: number): string {

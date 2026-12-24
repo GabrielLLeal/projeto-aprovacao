@@ -77,3 +77,36 @@ test("o ritmo se ajusta ao tempo que falta", () => {
   assert.equal(paceFor({ ...base, exam: today }).status, "encerrado");
   assert.equal(paceFor({ ...base, today: "2027-11-06" }).needed > 3, true);
 });
+
+test("a revisão vencida ocupa uma vaga do dia, no lugar de um tema novo", () => {
+  const tasks = patch(patch(seeds, "Matemática-1", { status: "concluído", doneAt: "2026-12-16" }), "Física-1", { status: "concluído", doneAt: "2026-12-17" });
+  const reviews = ["Matemática-1", "Física-1"];
+  const result = plan(tasks, { reviews });
+  assert.equal(result.review.id, "Matemática-1");
+  assert.equal(result.picks.length, 2);
+  assert.equal(result.moreReviews, 1);
+  assert.equal(plan(tasks).picks.length, 3);
+
+  const reviewed = plan(tasks, { reviews: ["Física-1"], day: { date: today, swapped: [], extra: 0, reviewed: ["Matemática-1"] } });
+  assert.deepEqual([reviewed.review, reviewed.picks.length, reviewed.reviewedToday, reviewed.moreReviews], [undefined, 2, 1, 1]);
+
+  const skipped = plan(tasks, { reviews, day: { date: today, swapped: [], extra: 0, noReview: true } });
+  assert.deepEqual([skipped.review, skipped.picks.length], [undefined, 3]);
+  assert.equal(plan(tasks, { reviews, day: { date: "2026-12-23", swapped: [], extra: 0, noReview: true } }).review.id, "Matemática-1");
+});
+
+test("a revisão não trava quem faz um tema por dia nem invade o dia livre", () => {
+  const tasks = patch(seeds, "Matemática-1", { status: "concluído", doneAt: "2026-12-16" });
+  const one = plan(tasks, { reviews: ["Matemática-1"], perDay: 1 });
+  assert.deepEqual([one.review.id, one.picks.length], ["Matemática-1", 1]);
+  assert.equal(plan(tasks, { reviews: ["Matemática-1"], today: "2026-12-27", day: { date: "2026-12-27", swapped: [], extra: 0 } }).review, undefined);
+  const stuck = patch(seeds, "Matemática-1", { status: "em andamento" });
+  assert.equal(plan(stuck, { reviews: ["Matemática-1"] }).review, undefined);
+});
+
+test("o ritmo desconta a vaga da revisão", () => {
+  const base = { today, exam: "2027-03-01", days, remaining: 99 };
+  const pace = paceFor({ ...base, perDay: 2 });
+  assert.equal(pace.status, "apertado");
+  assert.notEqual(paceFor({ ...base, perDay: pace.suggested }).status, "apertado");
+});
