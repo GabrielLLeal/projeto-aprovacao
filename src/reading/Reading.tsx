@@ -47,7 +47,7 @@ export function TopicReading({ topic, focus, onPractice }: Props) {
       </div>
       <iframe key={reading.url} className="topic-reading-frame" src={reading.url}
         title={"PDF: " + reading.title} loading="lazy"/>
-      <p className="topic-reading-fallback">Se o PDF não aparecer acima, ou se você estiver no celular, abra em outra aba.</p>
+      <p className="topic-reading-fallback">O PDF pode levar alguns segundos para aparecer. Se não aparecer, ou se você estiver no celular, abra em outra aba.</p>
     </>}
     {videos.length > 0 && <div className="topic-videos">
       <h3><PlayCircle size={16} aria-hidden="true"/> {reading ? "Se precisar, assista à aula" : "Aulas no YouTube"}</h3>

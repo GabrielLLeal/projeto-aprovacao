@@ -26,6 +26,10 @@ test("leituras apontam para temas existentes e para PDFs em https", () => {
   }
 });
 
+test("todos os temas têm leitura em PDF", () => {
+  assert.deepEqual([...topicIds].filter(id => !readings[id]?.length), []);
+});
+
 test("os temas de Cinemática têm leitura e o vínculo usa o id do currículo", () => {
   for (const id of ["Física-2", "Física-3", "Física-4", "Física-5"]) {
     assert.ok(readingsFor({ id }).length > 0, id);

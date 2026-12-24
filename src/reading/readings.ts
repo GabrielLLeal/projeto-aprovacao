@@ -1,3 +1,5 @@
+import { libraryReadings } from "./library.ts";
+
 // Leituras de fontes públicas e acadêmicas. O site guarda apenas o link:
 // o PDF continua hospedado pela instituição que o publicou.
 export type Reading = {
@@ -41,7 +43,7 @@ const mat = (book: keyof typeof matematica, from: number, to: number, title: str
   pages: "p. " + from + " a " + to + " do PDF"
 });
 
-export const readings: Record<string, Reading[]> = {
+const firstReadings: Record<string, Reading[]> = {
   "Física-2": [
     {
       title: "Introdução ao estudo dos movimentos: referencial, posição e velocidade média",
@@ -206,6 +208,12 @@ export const readings: Record<string, Reading[]> = {
       "Aula 7: como medir se os dados estão próximos ou espalhados.")
   ]
 };
+
+// Temas que já tinham leitura mantêm os primeiros materiais e ganham os novos no fim.
+export const readings: Record<string, Reading[]> = { ...firstReadings };
+for (const [topicId, items] of Object.entries(libraryReadings)) {
+  readings[topicId] = [...(firstReadings[topicId] ?? []), ...items];
+}
 
 export function readingsFor(topic: { id: string; curriculumId?: string }): readonly Reading[] {
   return readings[topic.curriculumId ?? topic.id] ?? [];
